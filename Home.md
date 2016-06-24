@@ -1,3 +1,3 @@
 Welcome to the SKPrime wiki!
 
-Please see the [[branch management rules]] if you are a repository maintainer.
+Please see the [[branch management rules]] for guidance on the proper branch to direct pull requests.
