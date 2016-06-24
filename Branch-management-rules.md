@@ -15,3 +15,5 @@ Supporting branches:
     - Branches from `develop`.
     - Merges back into `develop`.
     - Naming convention: `#X_*` where `X` is an issue number recording work for the new feature and `*` is a short descriptive name for the feature branch.
+
+tl;dr -- If you are fixing bugs, please create pull requests to a hotfix branch (ask a repository maintainer to create one if it doesn't exist). If you are creating new features, create pull requests onto the develop branch.
